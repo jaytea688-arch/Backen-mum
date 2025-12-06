@@ -1,0 +1,11 @@
+{
+  "status": true,
+  "user": {
+    "username": "admin",
+    "email": "admin@mail.com",
+    "provinsi": "Jawa Barat",
+    "kota": "Bandung",
+    "alamat": "Jl. Raya No. 1",
+    "avatar": "https://raw.githubusercontent.com/USERNAME/drn-backend/main/avatar/user1.png"
+  }
+}
